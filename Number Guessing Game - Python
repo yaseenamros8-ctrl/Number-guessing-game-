@@ -1,0 +1,14 @@
+import random
+
+number = random.randint(1, 10)
+guess = 0
+
+while guess != number:
+    guess = int(input("خمن رقم من 1 لـ 10: "))
+
+    if guess > number:
+        print("الرقم أصغر من كده 👇")
+    elif guess < number:
+        print("الرقم أكبر من كده 👆")
+
+print("مبروك كسبت 🎉")
